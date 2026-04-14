@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GreenTomato - AI Solutions, Digital Human & Software Development. We partner with companies to inspire hearts and minds with impactful experiences.">
+  <meta name="keywords" content="AI, Digital Human, Software Development, AI Transformation, Technology">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="GreenTomato | AI Solutions & Software Development">
+  <meta property="og:description" content="We partner with companies to inspire hearts and minds with impactful experiences.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.gtomato.com">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GreenTomato | AI Solutions & Software Development">
+
+  <title>GreenTomato | AI Solutions, Digital Human & Software Development</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container navbar-container">
+      <a href="/" class="navbar-brand" aria-label="GreenTomato Homepage">
+        <svg class="navbar-logo" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2" fill="none"/>
+          <path d="M25 8C16.716 8 10 14.716 10 25C10 35.284 16.716 42 25 42" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="25" cy="20" r="4" fill="currentColor"/>
+          <path d="M32 30C32 30 28 34 25 34C22 34 18 30 18 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        GreenTomato
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navbar-menu">
+        <li><a href="#about" class="navbar-link">About Us</a></li>
+        <li><a href="#services" class="navbar-link">Services</a></li>
+        <li><a href="#insights" class="navbar-link">Insights</a></li>
+        <li><a href="#careers" class="navbar-link">Careers</a></li>
+        <li><a href="#contact" class="navbar-btn navbar-btn-primary">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Welcome">
+      <div class="hero-bg" aria-hidden="true">
+        <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#1a1f3a;stop-opacity:1" />
+              <stop offset="50%" style="stop-color:#2d3561;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#1a1f3a;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#heroGradient)"/>
+          <!-- Animated background circles -->
+          <circle cx="10%" cy="20%" r="200" fill="rgba(37, 99, 235, 0.1)">
+            <animate attributeName="cy" values="20%;25%;20%" dur="8s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="90%" cy="80%" r="300" fill="rgba(5, 150, 105, 0.08)">
+            <animate attributeName="cy" values="80%;75%;80%" dur="10s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="70%" cy="30%" r="150" fill="rgba(249, 115, 22, 0.06)">
+            <animate attributeName="cx" values="70%;65%;70%" dur="12s" repeatCount="indefinite"/>
+          </circle>
+        </svg>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="hero-badge">Welcome to GreenTomato</span>
+        <h1 class="hero-title">Want to deliver the experiences of tomorrow?</h1>
+        <p class="hero-subtitle">We partner with companies to inspire hearts and minds with impactful AI-driven experiences.</p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-primary btn-lg">Let's explore</a>
+          <a href="#services" class="btn btn-glass btn-lg">Our Services</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>Scroll to discover</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content scroll-animate">
+            <span class="section-tag">About Us</span>
+            <h2 class="about-title" id="about-title">We inspire hearts and minds</h2>
+            <p class="about-text">
+              Since 2003, we have been transforming the digital experiences delivered by local and international clients.
+              We help companies enhance and future-ready your digital services to keep pace with the ever-changing
+              needs of your customers.
+            </p>
+            <p class="about-text">
+              Our team of experts combines strategic thinking with cutting-edge technology to create solutions
+              that drive business growth and delight users.
+            </p>
+            <a href="/about-us" class="btn btn-secondary">Who we are</a>
+
+            <div class="about-stats">
+              <div class="stat">
+                <div class="stat-value">20+</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">500+</div>
+                <div class="stat-label">Projects Delivered</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">150+</div>
+                <div class="stat-label">Team Members</div>
+              </div>
+            </div>
+          </div>
+          <div class="about-image scroll-animate">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop"
+                 alt="GreenTomato modern office space"
+                 loading="lazy"
+                 width="800"
+                 height="600">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header scroll-animate">
+          <span class="section-tag">What We Do</span>
+          <h2 class="section-title" id="services-title">Transform your digital future</h2>
+          <p class="section-subtitle">
+            We design and deploy strategies that enable cross-functional efforts to deliver
+            impactful experiences for your business.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <article class="service-card scroll-animate">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3M3.343 3.343l-.707.707m15.482 15.482l-.707.707M12 21v-1M5.636 16.364l-.707-.707m12.07-12.07l-.707-.707M6 12a6 6 0 1012 0 6 6 0 00-12 0z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Strategy + Design</h3>
+            <p class="service-description">
+              By understanding your situations and needs, we curate a multi-faceted journey with
+              different goals and strategies to offer you distinctive service experiences.
+            </p>
+            <a href="/services#strategy" class="service-link">
+              Learn more
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service Card 2 -->
+          <article class="service-card scroll-animate">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Technology Enablement</h3>
+            <p class="service-description">
+              We design and deploy strategies that enable cross-functional efforts to deliver
+              impactful experiences through cutting-edge technology solutions.
+            </p>
+            <a href="/services#technology" class="service-link">
+              Learn more
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service Card 3 -->
+          <article class="service-card scroll-animate">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">AI & Digital Human</h3>
+            <p class="service-description">
+              Transform customer experiences with our AI-powered digital human solutions,
+              including Mirako - redefining AI-powered hospitality and customer service.
+            </p>
+            <a href="https://gtomato.ai" class="service-link">
+              Learn more
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service Card 4 -->
+          <article class="service-card scroll-animate">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">AI Video Production</h3>
+            <p class="service-description">
+              Create engaging video content powered by AI technology. From concept to delivery,
+              we help you tell your story with cutting-edge video production.
+            </p>
+            <a href="https://gtomato.ai/video-production" class="service-link">
+              Learn more
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service Card 5 -->
+          <article class="service-card scroll-animate">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Mobile Development</h3>
+            <p class="service-description">
+              Build native and cross-platform mobile applications that deliver exceptional
+              user experiences on iOS and Android devices.
+            </p>
+            <a href="/services#mobile" class="service-link">
+              Learn more
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service Card 6 -->
+          <article class="service-card scroll-animate">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Web Platforms</h3>
+            <p class="service-description">
+              Design and develop scalable web platforms that engage users and drive business
+              results. From landing pages to complex web applications.
+            </p>
+            <a href="/services#web" class="service-link">
+              Learn more
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="/services" class="btn btn-primary btn-lg">Turn ideas into actions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section class="section insights" id="insights" aria-labelledby="insights-title">
+      <div class="container">
+        <div class="section-header scroll-animate">
+          <span class="section-tag">Insights</span>
+          <h2 class="section-title" id="insights-title">Ideas transform our world</h2>
+          <p class="section-subtitle">
+            Our experts are here to share insights, trends, and innovations shaping the future of technology.
+          </p>
+        </div>
+
+        <div class="insights-grid">
+          <!-- Article 1 -->
+          <article class="insight-card scroll-animate">
+            <img src="https://images.unsplash.com/photo-1560439514-4e9645039924?w=600&h=400&fit=crop"
+                 alt="CES 2026 event showcase"
+                 class="insight-image"
+                 loading="lazy"
+                 width="600"
+                 height="400">
+            <div class="insight-content">
+              <span class="insight-tag">Case Study</span>
+              <h3 class="insight-title">XOXO Beverage at CES 2026: Redefining AI-Powered Hospitality</h3>
+              <p class="insight-excerpt">
+                In the fast-paced world of Hong Kong Retail and F&B, efficiency is key, but connection
+                drives loyalty. Discover how Mirako's interactive AI digital human transformed the experience.
+              </p>
+              <div class="insight-meta">
+                <div class="insight-author">
+                  <div class="insight-avatar" aria-hidden="true"></div>
+                  <span>Danny Kok<br>Director of Innovation</span>
+                </div>
+                <time datetime="2026-01">Jan 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="insight-card scroll-animate">
+            <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&h=400&fit=crop"
+                 alt="AI avatar technology concept"
+                 class="insight-image"
+                 loading="lazy"
+                 width="600"
+                 height="400">
+            <div class="insight-content">
+              <span class="insight-tag">Technical</span>
+              <h3 class="insight-title">Beyond Chatbots: Transforming Customer Experience with Mirako's Agentic AI</h3>
+              <p class="insight-excerpt">
+                In the race for AI efficiency, the biggest risk for brands is losing their soul.
+                Automation is powerful, but it leaves your customers feeling cold without the human touch.
+              </p>
+              <div class="insight-meta">
+                <div class="insight-author">
+                  <div class="insight-avatar" aria-hidden="true" style="background: var(--color-secondary);"></div>
+                  <span>Anita Wong<br>Technology Architect</span>
+                </div>
+                <time datetime="2026-01">Jan 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="insight-card scroll-animate">
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=600&h=400&fit=crop"
+                 alt="AI marketing technology"
+                 class="insight-image"
+                 loading="lazy"
+                 width="600"
+                 height="400">
+            <div class="insight-content">
+              <span class="insight-tag">Technical</span>
+              <h3 class="insight-title">Reimagine with AI-Powered Marketers: Unlocking Business Growth</h3>
+              <p class="insight-excerpt">
+                The marketing landscape is in constant flux, demanding innovative approaches to capture
+                attention, build relationships, and drive conversions with AI-powered solutions.
+              </p>
+              <div class="insight-meta">
+                <div class="insight-author">
+                  <div class="insight-avatar" aria-hidden="true" style="background: var(--color-accent);"></div>
+                  <span>Danny Kok<br>Director of Innovation</span>
+                </div>
+                <time datetime="2025-02">Feb 2025</time>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-12">
+          <a href="/insights" class="btn btn-secondary btn-lg">
+            Get some refreshment
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 8px;">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section class="section careers" id="careers" aria-labelledby="careers-title">
+      <div class="container">
+        <div class="careers-grid">
+          <div class="careers-content scroll-animate">
+            <span class="section-tag" style="color: rgba(255,255,255,0.8);">Careers</span>
+            <h2 class="careers-title" id="careers-title">The talent to transform</h2>
+            <p class="careers-text">
+              We cultivate our talent to acquire new skills and knowledge, empowering the delivery
+              of the best possible experiences to our clients. Discover how our team shapes the future.
+            </p>
+            <a href="/careers" class="btn btn-primary btn-lg">Meet our GTers</a>
+          </div>
+          <div class="careers-image scroll-animate">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=600&fit=crop"
+                 alt="GreenTomato team collaboration"
+                 loading="lazy"
+                 width="800"
+                 height="600">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-container scroll-animate">
+          <div class="cta-content">
+            <h2 class="cta-title" id="cta-title">Build the future with us!</h2>
+            <p class="cta-text">
+              Ready to transform your digital experiences? Let's discuss how we can help you
+              achieve your business goals with innovative technology solutions.
+            </p>
+            <div class="hero-buttons" style="justify-content: center;">
+              <a href="/contact-us" class="btn btn-outline btn-lg">Begin your journey</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <svg class="footer-logo" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M25 8C16.716 8 10 14.716 10 25C10 35.284 16.716 42 25 42" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="25" cy="20" r="4" fill="currentColor"/>
+            <path d="M32 30C32 30 28 34 25 34C22 34 18 30 18 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <h3 class="footer-brand-title">GreenTomato</h3>
+          <p class="footer-brand-text">
+            AI Solutions, Digital Human & Software Development. Inspiring hearts and minds
+            with impactful experiences since 2003.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/GreenTomatoMobile" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/company/green-tomato-limited" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/greentomatolimited/" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- About Links -->
+        <div class="footer-column">
+          <h4 class="footer-title">About Us</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us">Our Mission</a></li>
+            <li><a href="/about-us/our-story">Our Story</a></li>
+            <li><a href="/about-us/our-leaders">Our Leaders</a></li>
+            <li><a href="/about-us/ecosystem">Our Ecosystem</a></li>
+            <li><a href="https://gt-terraform-web-s3-prod.s3.ap-east-1.amazonaws.com/uploads/ESG_Report_2024.pdf">ESG Report</a></li>
+          </ul>
+        </div>
+
+        <!-- Careers Links -->
+        <div class="footer-column">
+          <h4 class="footer-title">Careers</h4>
+          <ul class="footer-links">
+            <li><a href="/careers">Our Values</a></li>
+            <li><a href="/careers/join-our-team">Join Our Team</a></li>
+            <li><a href="/careers/talent-story">Talent Stories</a></li>
+          </ul>
+        </div>
+
+        <!-- Discover Links -->
+        <div class="footer-column">
+          <h4 class="footer-title">Discover</h4>
+          <ul class="footer-links">
+            <li><a href="/services">Services</a></li>
+            <li><a href="/insights">Insights</a></li>
+            <li><a href="/contact-us">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          Copyright © 2026 Green Tomato Limited. All rights reserved.
+        </p>
+        <div class="footer-legal">
+          <a href="/support/terms-conditions">Terms & Conditions</a>
+          <a href="/support/privacy-statement">Privacy Statement</a>
+          <a href="/support/cookie-policy">Cookie Policy</a>
+          <a href="/support/web-accessibility-conformance-statements">Web Accessibility</a>
+        </div>
+        <div class="footer-lang">
+          <a href="/zh-hk">繁體中文</a>
+          <a href="/zh-cn">簡體中文</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
